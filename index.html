@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WooSheet Pro — Export WooCommerce Products &amp; Variants to Shopify CSV</title>
+  <meta name="description" content="100% local Chrome extension that exports WooCommerce products, multi-option variants, variant images, and collections to import-ready Shopify Official CSV. Try 25 products free, $29 one-time." />
+  <style>
+    :root { --bg:#f8fafc; --ink:#0f172a; --muted:#475569; --brand:#059669; --border:#e2e8f0; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif; color:var(--ink); background:var(--bg); line-height:1.6; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 32px 20px 64px; }
+    nav { display:flex; justify-content:space-between; align-items:center; margin-bottom:48px; }
+    .logo { font-weight:800; font-size:18px; color:var(--ink); text-decoration:none; }
+    nav a { color:var(--muted); text-decoration:none; margin-left:20px; font-size:14px; font-weight:500; }
+    .hero { text-align:center; padding: 24px 0 40px; }
+    .pill { display:inline-block; background:#ecfdf5; color:#047857; border:1px solid #a7f3d0; font-size:12px; font-weight:700; padding:4px 12px; border-radius:999px; margin-bottom:14px; }
+    h1 { font-size:40px; line-height:1.15; margin:0 0 16px; letter-spacing:-0.02em; }
+    .sub { font-size:17px; color:var(--muted); max-width:660px; margin:0 auto 28px; }
+    .cta-row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:12px 22px; border-radius:10px; font-weight:700; text-decoration:none; font-size:15px; }
+    .btn-primary { background:var(--brand); color:#fff; }
+    .btn-outline { background:#fff; color:var(--ink); border:1px solid #cbd5e1; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:16px; margin:40px 0; }
+    .card { background:#fff; border:1px solid var(--border); border-radius:12px; padding:20px; }
+    .card h3 { margin:0 0 8px; font-size:16px; }
+    .card p { margin:0; color:var(--muted); font-size:14px; }
+    .pricing { display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:18px; margin-top:24px; }
+    .price-card { background:#fff; border:1px solid var(--border); border-radius:14px; padding:24px; }
+    .price-card.featured { border:2px solid var(--brand); }
+    .price { font-size:34px; font-weight:800; margin:10px 0; }
+    .price span { font-size:14px; font-weight:500; color:var(--muted); }
+    ul { padding-left:18px; color:var(--muted); font-size:14px; }
+    footer { margin-top:56px; padding-top:24px; border-top:1px solid var(--border); font-size:13px; color:var(--muted); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="logo" href="index.html">WooSheet Pro</a>
+      <div>
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#refunds">Refund Policy</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+    </nav>
+
+    <section class="hero">
+      <span class="pill">Manifest V3 · 100% Local · Zero Subscriptions</span>
+      <h1>Export WooCommerce Products &amp; All Variants to Import-Ready Shopify CSV</h1>
+      <p class="sub">
+        Stop paying $40 for broken spreadsheets that fail Shopify validation. WooSheet Pro captures all variant SKUs, prices, variant images, and collections right inside Chrome — test 25 full products free before you buy.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#pricing">Get Lifetime License ($29)</a>
+        <a class="btn btn-outline" href="#features">See What's Included</a>
+      </div>
+    </section>
+
+    <section id="features" class="grid">
+      <div class="card">
+        <h3>Official 35-Column Shopify CSV</h3>
+        <p>Strict RFC-4180 escaping, UTF-8 BOM, deduplicated handles, multi-variant rows, and extra gallery image rows built for zero-error Shopify import.</p>
+      </div>
+      <div class="card">
+        <h3>Full Variant SKUs &amp; Variant Images</h3>
+        <p>Resolves up to 3 option axes (Color, Size, Fit), individual variant pricing, compare-at prices, and per-variant images via Store API + DOM fallback.</p>
+      </div>
+      <div class="card">
+        <h3>100% Local Privacy</h3>
+        <p>Click-only <code>activeTab</code> permission — zero <code>&lt;all_urls&gt;</code> tracking and zero store data sent to external servers.</p>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Simple One-Time Pricing</h2>
+      <div class="pricing">
+        <div class="price-card">
+          <h3>Free Trial</h3>
+          <div class="price">$0 <span>forever</span></div>
+          <ul>
+            <li>Export first 25 full products (all variants &amp; images)</li>
+            <li>Shopify Official CSV &amp; WooCommerce CSV</li>
+            <li>Pre-export RFC-4180 validator</li>
+            <li>No account or credit card required</li>
+          </ul>
+        </div>
+        <div class="price-card featured">
+          <h3>Solo Lifetime</h3>
+          <div class="price">$29 <span>one-time</span></div>
+          <ul>
+            <li>Unlimited full-store &amp; collection exports</li>
+            <li>Automatic price markup &amp; <code>.99</code> rounding</li>
+            <li>Activate on up to 2 Chrome devices</li>
+            <li>Instant license key delivered via Creem</li>
+          </ul>
+        </div>
+        <div class="price-card">
+          <h3>Agency Lifetime</h3>
+          <div class="price">$49 <span>one-time</span></div>
+          <ul>
+            <li>Everything in Solo Lifetime</li>
+            <li>Activate on up to 5 team Chrome devices</li>
+            <li>Built for migration agencies &amp; VA teams</li>
+            <li>Priority email support</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="refunds" style="margin-top:42px;">
+      <h2>14-Day Refund Policy</h2>
+      <p style="color:var(--muted); font-size:14px;">
+        We offer a 25-product free export so you can verify zero-error Shopify import before purchasing. If WooSheet Pro fails to work as described on a standard WooCommerce store, email <strong>support@woosheetpro.com</strong> within 14 days of purchase with your Creem order ID for a full refund.
+      </p>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 WooSheet Pro. Not affiliated with WooCommerce or Shopify.</span>
+      <span><a href="privacy.html" style="color:inherit;">Privacy Policy</a> · support@woosheetpro.com</span>
+    </footer>
+  </div>
+</body>
+</html>

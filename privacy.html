@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — WooSheet Pro</title>
+  <style>
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color:#0f172a; background:#f8fafc; line-height:1.65; }
+    .wrap { max-width:760px; margin:0 auto; padding:40px 20px 64px; }
+    h1 { font-size:28px; margin-bottom:6px; }
+    h2 { font-size:18px; margin-top:28px; }
+    p, li { color:#334155; font-size:15px; }
+    .meta { color:#64748b; font-size:13px; margin-bottom:28px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Privacy Policy — WooSheet Pro</h1>
+    <div class="meta">Last Updated: December 28, 2026</div>
+
+    <p>WooSheet Pro is built with a strict local-first architecture. We do not operate a data-collection backend and we do not collect, sell, or share your browsing history or exported store catalogs.</p>
+
+    <h2>1. Data Processed Locally in Your Browser</h2>
+    <p>When you click the WooSheet Pro toolbar icon on an active browser tab, the extension reads publicly visible WooCommerce catalog data on that tab solely to build a CSV file saved locally to your device. Exported product data never leaves your browser.</p>
+
+    <h2>2. Minimal Browser Permissions</h2>
+    <ul>
+      <li><strong>activeTab &amp; scripting</strong>: Used strictly when you click the extension icon to inspect the single active tab. WooSheet Pro never runs automatically in the background across websites.</li>
+      <li><strong>downloads</strong>: Used only to save your generated CSV file to your computer.</li>
+      <li><strong>storage</strong>: Stores your local device identifier and optional Pro license activation cache in Chrome's local storage.</li>
+    </ul>
+
+    <h2>3. Optional Pro License Activation (Creem)</h2>
+    <p>If you purchase an optional one-time Pro license, payment processing, tax handling, and license issuance are handled by our Merchant of Record, <strong>Creem</strong>. When you enter a license key in WooSheet Pro, only the license key and a randomly generated anonymous device label (e.g., <code>WooSheet-Chrome-a1b2c3d4</code>) are sent to <code>https://api.creem.io/v1/client/licenses/*</code> to verify activation.</p>
+
+    <h2>4. Optional Anonymous Usage Analytics (Opt-Out Anytime)</h2>
+    <p>To detect broken store compatibility or export errors, WooSheet Pro may optionally send strictly anonymous feature-usage counters (only: anonymous event name such as <code>export_succeeded</code>, selected CSV format, coarse item count bucket such as <code>1-25</code> or <code>100+</code>, and coarse error code enum). We <strong>never</strong> transmit store URLs, domains, product titles, SKUs, emails, license keys, or cookies. You can turn this off with one click at any time using the <strong>"Anonymous usage analytics"</strong> checkbox in the popup footer (stored locally in <code>chrome.storage.local</code>).</p>
+
+    <h2>5. Contact</h2>
+    <p>Questions or privacy inquiries: <strong>support@woosheetpro.com</strong>.</p>
+    <p><a href="index.html">&larr; Back to WooSheet Pro</a></p>
+  </div>
+</body>
+</html>
